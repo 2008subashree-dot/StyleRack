@@ -1,46 +1,60 @@
-# StyleRack — Local e-commerce starter
+# StyleRack – Online Clothing Showcase
 
-A learning/demo e-commerce application built with Flask, SQLite, HTML, CSS and JavaScript.
+**StyleRack** is a fashion e-commerce website built using Python Flask, SQLite, HTML, CSS and JavaScript. It provides an interactive platform where users can explore clothing collections, view product details, add items to their shopping bag and place demo orders.
 
-## Run on Windows
+## Features
+
+- Attractive fashion-focused homepage
+- Clothing collections displayed using HTML figure and figcaption elements
+- Product catalogue with search and category filtering
+- Individual product detail pages
+- User registration and login
+- Shopping bag with quantity management
+- Demo checkout and order history
+- Admin dashboard for product and order management
+- SQLite database integration
+- Responsive styling and interactive user interface
+
+## Technologies Used
+
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Backend:** Python, Flask
+- **Database:** SQLite
+- **Version Control:** Git and GitHub
+
+## How to Run on Windows
 
 1. Install Python 3.10 or newer.
-2. Open this folder in VS Code.
-3. Open Terminal → New Terminal.
-4. Run:
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Install the required packages:
 
 ```bat
 py -m venv .venv
-.venv\Scripts\activate
-python -m pip install -r requirements.txt
-python app.py
+.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-5. Open http://127.0.0.1:5000
+5. Start the application:
 
-If PowerShell blocks activation, use Command Prompt in VS Code, or run:
 ```bat
-.venv\Scripts\python.exe -m pip install -r requirements.txt
 .venv\Scripts\python.exe app.py
 ```
 
-## Demo admin login
+6. Open your browser and visit:
+
+`http://127.0.0.1:5000`
+
+## Demo Admin Login
 
 - Email: `admin@stylerack.local`
 - Password: `ChangeThisAdmin123`
 
-Change the demo admin password before using this anywhere beyond your own laptop. The admin credentials can be set with environment variables `STYLERACK_ADMIN_EMAIL` and `STYLERACK_ADMIN_PASSWORD` before the first run.
+These are local demonstration credentials. Change them before any public deployment.
 
-## Included
+## Project Team
 
-- Product catalogue with seeded sample products
-- Search and category filtering
-- Registration and login with hashed passwords
-- Session-based shopping bag and quantity updates
-- Demo checkout and order history
-- Admin product creation and order-status updates
-- SQLite database created automatically
+Developed as a team project for the web development contest.
 
-## Important limitations
+## Note
 
-This is a local learning project. Checkout records a demo order and does **not** take payments. It is not production-ready: before public deployment, configure a strong secret key, secure cookies, CSRF protection, input validation, rate limiting, backups, and a real payment provider. Never collect or store card details yourself.
+This is an educational demonstration project. Checkout creates demo orders and does not process real payments. It is not intended for production use without additional security and payment integration.
