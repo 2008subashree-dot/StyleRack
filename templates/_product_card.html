@@ -1,0 +1,24 @@
+
+<figure class="product-card">
+    <a class="product-image" href="{{ url_for('product_detail', product_id=product.id) }}">
+        <img src="{{ product.image_url }}" alt="{{ product.name }}" loading="lazy">
+        <span class="image-tag">STYLE PICK</span>
+    </a>
+
+    <figcaption class="product-info">
+        <div>
+            <p class="product-category">{{ product.category }}</p>
+            <a class="product-name" href="{{ url_for('product_detail', product_id=product.id) }}">
+                {{ product.name }}
+            </a>
+        </div>
+
+        <b>₹{{ '%.0f'|format(product.price) }}</b>
+    </figcaption>
+
+    <form method="post" action="{{ url_for('add_to_cart', product_id=product.id) }}">
+        <button class="add-button" {% if product.stock <= 0 %}disabled{% endif %}>
+            {% if product.stock > 0 %}Add to bag +{% else %}Sold out{% endif %}
+        </button>
+    </form>
+</figure>
